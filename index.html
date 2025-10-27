@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cyclo Heroes</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container flex-between">
+      <h1 class="logo">Cyclo Heroes</h1>
+      <nav class="nav-desktop">
+        <a href="#accueil">Accueil</a>
+        <a href="#categories">Catégories</a>
+        <a href="#produits">Vélos</a>
+        <a href="#a-propos">À propos</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="actions">
+        <button id="searchBtn">🔍</button>
+        <button id="favBtn">❤️</button>
+        <button id="cartBtn">🛒 <span id="cartCount">0</span></button>
+        <button id="userBtn">👤</button>
+        <button id="menuToggle">☰</button>
+      </div>
+    </div>
+    <nav id="navMobile" class="nav-mobile hidden">
+      <a href="#accueil">Accueil</a>
+      <a href="#categories">Catégories</a>
+      <a href="#produits">Vélos</a>
+      <a href="#a-propos">À propos</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section id="accueil" class="hero">
+  <div class="hero-text">
+    <h1>Offrir un vélo à chaque personne</h1>
+    <p>
+      Quel que soit son âge, sa morphologie, son usage — du plus jeune aux grands super héros,
+      de l’urbain au sportif, du loisir aux trajets quotidiens.
+    </p>
+    <p>
+      Célébrer le côté héroïque du cyclisme : chaque utilisateur devient un “super héros” à sa manière.
+    </p>
+    <div class="hero-actions">
+      <button class="btn-primary">Voir la collection</button>
+      <button class="btn-outline">En savoir plus</button>
+    </div>
+  </div>
+
+  <div class="hero-img">
+    <img src="images/page-accueil-version-1.png" alt="Cycliste en action">
+  </div>
+</section>  
+
+  <!-- Catégories -->
+  <section id="categories" class="categories">
+    <h2>Nos Catégories</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="images/velo-ville-super-heroines.png" alt="Vélo de Ville">
+        <h3>Vélos de Ville</h3>
+        <p>Confort et style pour vos déplacements urbains</p>
+      </div>
+      <div class="card">
+        <img src="images/page-vtt-foret-superman.png" alt="VTT">
+        <h3>VTT</h3>
+        <p>Performance et robustesse pour les sentiers</p>
+      </div>
+      <div class="card">
+        <img src="images/velos-balade-captain-america.png" alt="Vélo de Route">
+        <h3>Vélos de Route</h3>
+        <p>Légèreté et vitesse pour les passionnés</p>
+      </div>
+      <div class="card">
+        <img src="images/velo-voyage-electrique-spider-man.png" alt="Vélo Électrique">
+        <h3>Vélos Électriques</h3>
+        <p>Assistance à la pédale pour plus de facilité</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Produits -->
+  <section id="produits" class="produits">
+    <h2>Vélos en Vedette</h2>
+    <div class="grid" id="productsContainer">
+      <!-- Rempli par JS -->
+    </div>
+  </section>
+
+  <!-- À propos -->
+  <section id="a-propos" class="about">
+    <h2>Notre Histoire</h2>
+    <p>
+      Dès le début, leur conviction était claire : chaque cycliste, du débutant au compétiteur aguerri, 
+      mérite un vélo de qualité et des conseils adaptés. Ils voulaient offrir bien plus qu’un simple produit : 
+      une expérience, une communauté, et surtout la possibilité à chacun de devenir son propre héros sur deux roues.
+    </p>
+
+    <p>
+      Au fil des années, Cyclo Heroes a su se démarquer par :
+      -une sélection exigeante de vélos et d’équipements testés et approuvés,
+      -un accompagnement personnalisé pour guider les clients dans leurs choix,
+      -une volonté constante de démocratiser le cyclisme, en cassant l’image élitiste parfois associée à ce sport.
+    </p>
+
+    <p>
+      Aujourd’hui, Cyclo Heroes est bien plus qu’une boutique : c’est une communauté de passionnés, un lieu où se 
+      rencontrent les histoires de milliers de cyclistes, chacun avec ses défis, ses victoires et son envie de liberté.
+    </p>
+
+    <p>
+      Et l’aventure continue… car pour Antoine, Nicolas et toute l’équipe, chaque coup de pédale écrit 
+      une nouvelle page de l’histoire des Cyclo Heroes.
+    </p>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <h2>Contactez-nous</h2>
+    <form method="POST" action="contact.php">
+      <label>Nom <input type="text" name="name" required></label>
+      <label>Email <input type="email" name="email" required></label>
+      <label>Message <textarea name="message" required></textarea></label>
+      <button type="submit" class="btn-primary">Envoyer</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© <?php echo date("Y"); ?> CycloShop. Tous droits réservés.</p>
+  </footer>
+
+</body>
+</html>
